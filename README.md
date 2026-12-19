@@ -1,76 +1,20 @@
-<div align="center">
+# Manish Kumar · Software Engineer
 
-# 👨‍💻 Manish Kumar — Software Engineer Portfolio
+[Portfolio](https://manish-kumar-dev.encouragingfig64.chatgpt.site/) · [GitHub](https://github.com/manishpxl) · [LinkedIn](https://www.linkedin.com/in/manish-kumar-7b0535229/)
 
-### A modern developer portfolio showcasing real-world full stack applications, problem solving skills and industry experience.
+Explore my projects, freelance work, skills, experience and certifications. The responsive portfolio includes a live Kolkata clock, interactive project demos, a résumé and a contact form.
 
-[🌐 Live Portfolio](#) •
-[💼 LinkedIn](https://www.linkedin.com/in/manish-kumar-7b0535229/) •
-[💻 GitHub](https://github.com/manishkmr49)
+Run node server.js with Node 22+ and open http://localhost:3311. No dependencies required. GitHub Pages and Netlify can publish the repository root without a build step. Keep index.html at the root. Static deployments use the browser assistant.
 
-</div>
+## Email
+FormSubmit handles name, reply email, topic and message for manish19464@gmail.com. Test from the final HTTPS site. Submit once, open the activation email (including spam), confirm the form and send another message to check inbox delivery. Repeat verification if changing domain or recipient. If no confirmation arrives, visitors can continue on FormSubmit or open a populated email draft. Verify provider activation before relying on the form. A successful API response means accepted, not confirmed inbox delivery.
 
----
+## Assistant
+All visitors get local answers and nearest-neighbour search. Compatible browsers with a ready LanguageModel can generate replies locally. To enable hosted OpenAI replies on the Node server, set OPENAI_API_KEY privately and optionally OPENAI_MODEL. Check /api/status for enabled:true. The server sends up to three questions plus portfolio facts. Keep secrets out of the repository. Add spending limits and per-visitor throttling before opening public access. The current service limits each process to 15 calls/minute.
 
-## 🚀 About This Portfolio
-
-This portfolio highlights my experience in building scalable web applications, working with databases, and solving real-world development challenges.
-
-It focuses on **projects, practical exposure and development mindset** rather than just listing technologies.
-
----
-
-## 🛠 Tech Stack
-
-* **Languages:** JavaScript, Java, SQL
-* **Frontend:** React.js, HTML5, CSS3, Tailwind
-* **Backend:** Node.js, Express.js
-* **Database:** MongoDB, MySQL
-* **Concepts:** REST APIs, JWT Authentication, CRUD, MVC
-* **Tools:** Git, GitHub, VS Code, Eclipse
-
----
-
-## 📂 Featured Projects
-
-### 🌿 Green Garden — MERN Stack Application
-
-Full stack application with authentication, CRUD operations and modern responsive UI.
-
-### 📚 E-Learning Platform
-
-Interactive learning platform with structured course pages and responsive design.
-
-### 📦 Inventory Management System
-
-Java + SQL based backend system for managing product records and database operations.
-
----
-
-## 💼 Experience
-
-### MERN Stack Trainee — LTIMindtree
-
-Worked on developing full stack applications, building REST APIs and integrating frontend with backend services.
-
-### SQL Intern — Celebal Technologies
-
-Wrote optimized SQL queries and assisted in relational database design for real-world applications.
-
----
-
-## 🎯 Objective
-
-To contribute as an entry-level Software Engineer by building efficient, scalable and impactful software solutions while continuously improving technical and problem-solving skills.
-
----
-
-## 📫 Contact
-
-* Email: **[manish19464@gmail.com](mailto:manish19464@gmail.com)**
-* LinkedIn: https://www.linkedin.com/in/manish-kumar-7b0535229/
-* GitHub: https://github.com/manishkmr49
-
----
-
-⭐ If you like this portfolio, feel free to connect or give feedback.
+## Content
+Update facts.js for projects, studio.js for freelance details and index.html for profile and experience. Replace Manish_Kumar_Resume.pdf with the same filename. Skill comparisons are keyword matches. Interview, queue, shopping cart and inventory examples use illustrative data. TechRozgaar links to the GitHub repository.
+Six projects are featured. Four include interactive examples. Additional work is under More projects. The three website portraits are included.
+SVG logos are served locally from icons. Devicon logos are from github.com/devicons/devicon (MIT license included). Tailwind icon from vectorlogo.zone. Brand marks belong to their respective owners.
+Additional brand icons from Simple Icons and LobeHub icons. Skill groups and certification entries are in index.html, with matching chat facts in facts.js.
+Full HD 16:9 project screenshots open in a dialog. Edit destinations in facts.js to update live and source links. TechRozgaar and Inventory Management use repository previews. Green Garden shows its public login screen.
