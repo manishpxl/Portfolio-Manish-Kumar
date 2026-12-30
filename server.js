@@ -2,7 +2,7 @@ const http=require('node:http'),fs=require('node:fs')
 const {projects,destinations,clients,answers,highlights}=require('./facts')
 const key=process.env.OPENAI_API_KEY
 const context=JSON.stringify({projects,destinations,clients,highlights,profile:answers.map(a=>a[1])})
-const files=fs.readdirSync(__dirname).filter(f=>/^(index\.html|style\.css|icon\.svg|Manish_Kumar_Resume\.pdf|[\w-]+\.webp|(studio|app|pages|support|art|facts)\.js)$/.test(f)).concat(fs.readdirSync(__dirname+'/icons').filter(f=>f.endsWith('.svg')||f==='LICENSE.txt').map(f=>'icons/'+f))
+const files=fs.readdirSync(__dirname).filter(f=>/^(index\.html|style\.css|icon\.svg|manishkumar_resume\.pdf|[\w-]+\.webp|(studio|app|pages|support|art|facts)\.js)$/.test(f)).concat(fs.readdirSync(__dirname+'/icons').filter(f=>f.endsWith('.svg')||f==='LICENSE.txt').map(f=>'icons/'+f))
 let requests=0
 setInterval(()=>requests=0,60000).unref()
 http.createServer(async(req,res)=>{

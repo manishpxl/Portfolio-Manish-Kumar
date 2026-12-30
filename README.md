@@ -43,7 +43,7 @@ The chat searches the portfolio locally and can use a compatible browser’s on-
 - Edit `index.html` for the profile, skills, experience and certificates.
 - Edit `facts.js` for project links and assistant answers, and `studio.js` for freelance details.
 - Update `style.css` for responsive layouts and `pages.js` for navigation and animated roles.
-- Replace `Manish_Kumar_Resume.pdf` to update the downloadable résumé. Add new static files to `build.js` when needed.
+- Replace `manishkumar_resume.pdf` to update the downloadable résumé. Add new static files to `build.js` when needed.
 
 ## Credits
 

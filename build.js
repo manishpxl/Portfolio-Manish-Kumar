@@ -4,7 +4,7 @@ const path = require('node:path')
 const output = path.join(__dirname, 'dist')
 const files = [
   'index.html', 'style.css', 'app.js', 'art.js', 'facts.js', 'pages.js',
-  'studio.js', 'support.js', 'icon.svg', 'icons', 'Manish_Kumar_Resume.pdf',
+  'studio.js', 'support.js', 'icon.svg', 'icons', 'manishkumar_resume.pdf',
   'navy.webp', 'p0.webp', 'p1.webp', 'PrepNexa-AI.webp', 'TechRozgaar.webp',
   'Pandal-Hoppers.webp', 'Green-Garden.webp', 'Inventory-Management.webp',
   'E-Learning-Tech-Sphere.webp', 'Dinosaur-Game.webp'
