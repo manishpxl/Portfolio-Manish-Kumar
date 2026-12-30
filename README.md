@@ -1,6 +1,6 @@
 # Manish Kumar · Software Engineer
 
-[Live portfolio](https://manish-kumar-dev.encouragingfig64.chatgpt.site/) · [Netlify](https://manish-kumar-portfolio-website.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/manish-kumar-7b0535229/) · [GitHub](https://github.com/manishpxl)
+[Live portfolio](https://portfolio-manish-kumar-tau.vercel.app/) · [Netlify](https://manish-kumar-portfolio-website.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/manish-kumar-7b0535229/) · [GitHub](https://github.com/manishpxl)
 
 I build full-stack applications with React, Node.js and MongoDB. This portfolio brings together my projects, freelance websites, experience, technical skills and certifications.
 
@@ -29,6 +29,7 @@ Open [localhost:3311](http://localhost:3311). No package installation is needed.
 
 ## Publish
 
+- **Vercel** — The [Vercel configuration](vercel.json) runs `node build.js` and publishes `dist/`. After a production deployment, open the [live résumé](https://portfolio-manish-kumar-tau.vercel.app/manishkumar_resume.pdf) and check that it matches `manishkumar_resume.pdf` in the repository.
 - **Netlify** — Connect this repository, select `main` as the production branch and leave the base directory at the repository root. The included `netlify.toml` runs `node build.js` and publishes `dist/`. For manual deployment, run that command locally and upload the generated folder.
 - **GitHub Pages** — Serve the root of `main`. The site uses relative asset paths and hash navigation.
 
